@@ -13,8 +13,8 @@ A Flask-based web application that integrates with Azure OpenAI to provide an in
 ## Light/Dark Mode
 
 The chatbot includes a theme toggle button in the header:
-- Click the **🌙 Dark Mode** button to switch to dark theme
-- Click the **☀️ Light Mode** button to switch back to light theme
+- Click the ** Dark Mode** button to switch to dark theme
+- Click the ** Light Mode** button to switch back to light theme
 - Your theme preference is automatically saved to browser localStorage and will be remembered on future visits
 
 ## Prerequisites
